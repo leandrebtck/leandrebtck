@@ -1,1 +1,1 @@
-<img width="896" height="192" alt="car-cfd-banner" src="https://github.com/user-attachments/assets/9819df20-22fa-436f-96a9-b437ad566481" />
+<img width="1520" height="192" alt="car-cfd-banner (1)" src="https://github.com/user-attachments/assets/30de4bfc-4834-408d-ae25-1f1277646dd5" />
